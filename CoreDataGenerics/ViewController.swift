@@ -16,9 +16,9 @@ class ViewController: UIViewController {
     
     let nameTF: UITextField = UITextField()
     let usernameTF: UITextField = UITextField()
-    let loadBtn: UIButton = UIButton(type: UIButtonType.system)
-    let updateBtn: UIButton = UIButton(type: UIButtonType.system)
-    let clearBtn: UIButton = UIButton(type: UIButtonType.system)
+    let loadBtn: UIButton = UIButton(type: .system)
+    let updateBtn: UIButton = UIButton(type: .system)
+    let clearBtn: UIButton = UIButton(type: .system)
     
     override func viewDidLoad() {
         super.viewDidLoad()
